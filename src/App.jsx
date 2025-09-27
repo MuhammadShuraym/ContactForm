@@ -30,7 +30,7 @@ function App() {
   }
 
   try {
-    const response = await fetch("https://your-backend-url.com/api/contact", {
+    const response = await fetch("https://contact-backend-eosin.vercel.app/", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
